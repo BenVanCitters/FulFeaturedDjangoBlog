@@ -13,7 +13,7 @@ django>=2.2.13
 django-crispy-forms==1.7.2
 django-polls==0.1
 django-storages==1.7.1
-docutils==0.15.2
+docutils==0.23.1
 gunicorn==23.0.0
 hyperlink==19.0.0
 idna==3.15
